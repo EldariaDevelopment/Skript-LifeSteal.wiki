@@ -1,0 +1,1 @@
+Welcome to the Skript-LifeSteal wiki! Here we explain every part of the LifeSteal Software's features

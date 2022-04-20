@@ -20,7 +20,6 @@
 
 - [[Customize Icons]]
 - [[Customize Settings]]
-...
 
 ## Functions
 

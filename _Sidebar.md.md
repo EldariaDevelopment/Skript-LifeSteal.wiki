@@ -1,23 +1,39 @@
 ## Table of Contents
 
 - [[Home]]
-- [[Getting Started]]
+- [[Why Skript-LifeSteal?]]
 
-## Architecture
+## Getting Started
 
-- [[Authentication Flow]]
-- [[Administration]]
-...
+- [[Installation]]
+- [[Commands & Permissions]]
+- [[Compatibility]]
+- [[Limitations]]
 
-## Infrastructure
+## Features
 
-- [[Cron Jobs]]
-- [[Deployment Procedure]]
+- [[LifeSteal]]
+- [[Combat Timer]]
 - [[Environment Variables]]
+
+## Advanced Features
+
+- [[Customize Icons]]
+- [[Customize Settings]]
 ...
 
-## Operations
+## Functions
 
 - [[Debugging]]
 - [[Testing]]
-...
+
+## Files
+
+- [[Config.sk]]
+- [[LifeSteal.sk]]
+
+## Other Guides
+- [[How to set up Skript]]
+- [[How to configure weights in LuckPerms]]
+- [[How to configure Permissions in LuckPerms]]
+- [[How to fork this program ]]

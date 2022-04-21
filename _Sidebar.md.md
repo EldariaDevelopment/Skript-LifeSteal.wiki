@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [[Home]]
+- [[Credits]]
 - [[Why Skript-LifeSteal?]]
 
 ## Getting Started

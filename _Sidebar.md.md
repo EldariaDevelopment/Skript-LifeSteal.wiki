@@ -7,7 +7,7 @@
 ## Getting Started
 
 - [[Installation]]
-- [[Commands & Permissions]]
+- [[Commands-&-Permissions]]
 - [[Compatibility]]
 - [[Limitations]]
 

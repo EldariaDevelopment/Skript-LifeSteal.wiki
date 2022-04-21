@@ -10,32 +10,27 @@ All of the commands here are used by Skript-LifeSteal. Some commands need permis
 * [/LsGui]
   
   
-## /DcTimer [<text>] [<text>]
+## /DcTimer <text> <text>
 * Permissions:
 * Description:
 * Uses:
 
-## /setitem <text>
+## /setitem \<text\>
 * Permissions:
 * Description:
 * Uses:
 
-## /DcTimer
+## /setitemstack \<text\>
 * Permissions:
 * Description:
 * Uses:
 
-## /setitemstack <text>
+## /invsee \<player\>
 * Permissions:
 * Description:
 * Uses:
 
-## /setitemstack <text>
-* Permissions:
-* Description:
-* Uses:
-
-## /setitemstack <text>
+## /Lifesteal \[\<text\>\]
 * Permissions:
 * Description:
 * Uses:

@@ -10,10 +10,16 @@ All of the commands here are used by Skript-LifeSteal. Some commands need permis
 * [/LsGui]
   
   
-## /DcTimer <text> <text>
+## /DcTimer \[\<text\>\] \[\<text\>\]
+* Permissions: `Admin`
+* Description: Kicks users without the `Admin` Permission.
+* Uses:
+
+## /TestingGui \[\<text\>\] \[\<text\>\]
 * Permissions:
 * Description:
 * Uses:
+* Aliases: 
 
 ## /setitem \<text\>
 * Permissions:
@@ -29,11 +35,13 @@ All of the commands here are used by Skript-LifeSteal. Some commands need permis
 * Permissions:
 * Description:
 * Uses:
+* Aliases
 
 ## /Lifesteal \[\<text\>\]
-* Permissions:
-* Description:
+* Permissions: `Lifesteal.Admin.*`
+* Description: Opens the LifeSteal Gui, sub commands change different settings.
 * Uses:
+* Aliases
 
 ## Permissions
 * ``

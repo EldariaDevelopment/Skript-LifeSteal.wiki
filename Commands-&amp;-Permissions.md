@@ -1,1 +1,0 @@
-All of the commands here are used by Skript-LifeSteal. Some commands need permissions associated with them.

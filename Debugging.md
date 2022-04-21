@@ -1,0 +1,1 @@
+If you're having problems with the plugin such as spacing / normal errors then try re-importing the file and check [Limitations](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Limitations)

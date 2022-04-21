@@ -1,1 +1,2 @@
-test
+# Bukkit/Spigot/Paper
+Using Bukkit/Spigot/Paper is quite simple, install [Skript](https://github.com/SkriptLang/Skript/releases). Reload the server, then navigate to Skript files using  Plugins > Skript > Scripts and paste/import the MainSk file.

@@ -7,7 +7,7 @@
 ## Getting Started
 
 - [[Installation]]
-- [[Commands-&-Permissions]]
+- [Commands & Permissions](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions)
 - [[Compatibility]]
 - [[Limitations]]
 

@@ -1,13 +1,15 @@
 All of the commands here are used by Skript-LifeSteal. Some commands need permissions associated with them.
-* [/DcTimer]
-* [/TestingGui]
-* [/TestGui]
-* [/Gui]
-* [/Tg]
-* [/SetItemStack]
-* [/Lifesteal]
-* [/Ls]
-* [/LsGui]
+* [/DcTimer](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#dctimer-text-text)
+* [/TestingGui](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#testinggui-text-text)
+* [/TestGui](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#testinggui-text-text)
+* [/Gui](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#testinggui-text-text)
+* [/Tg](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#testinggui-text-text)
+* [/SetItem](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#setitem-text)
+* [/SetItemStack](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#setitemstack-text)
+* [/Lifesteal](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#lifesteal-text)
+* [/Ls](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#lifesteal-text)
+* [/LsGui](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#lifesteal-text)
+* [/InvSee](https://github.com/EldariaDevelopment/Skript-LifeSteal/wiki/Commands-&-Permissions#invsee-player)
   
   
 ## /DcTimer \[\<text\>\] \[\<text\>\]

@@ -37,3 +37,4 @@
 - [[How to configure weights in LuckPerms]]
 - [[How to configure Permissions in LuckPerms]]
 - [[How to fork this program ]]
+- [[How to download VS Code with Skript]]

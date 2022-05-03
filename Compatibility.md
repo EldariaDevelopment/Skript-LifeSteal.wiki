@@ -1,1 +1,1 @@
-test
+Compatible with versions 1.16+ of the Minecraft Java edition using Skript ( Use the latest version of Skript ).

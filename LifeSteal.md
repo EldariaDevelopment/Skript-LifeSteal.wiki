@@ -1,0 +1,1 @@
+As the Youtubers say, when you die you lose a heart and they gain a heart, or something like that.
